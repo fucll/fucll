@@ -9,11 +9,11 @@
 
 ### 💬 Chat Web 在线聊天工具
 一个基于网页的在线聊天应用，可直接在浏览器使用：
-👉 **[立即打开](https://fucll.github.io/chat-web/index.html)**
+👉 **[立即打开](https://fucll.github.io/chat-web/)**
 
 ### 💬 Agent Flow 智能体工作流编排
 一个类dify、扣子的工作流编排平台，可直接在浏览器使用：
-👉 **[立即打开](https://fucll.github.io/agent-flow/index.html)**
+👉 **[立即打开](https://fucll.github.io/agent-flow/)**
 
 ---
 
