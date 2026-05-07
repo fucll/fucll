@@ -8,7 +8,7 @@
 ## 🚀 在线项目
 
 ### 💬 Chat Web 在线聊天工具
-一个仿豆包的在线聊天工具，实现了写作模式、文生图、多模态、词槽输入框、流式Markdown渲染、Sources 来源引用、代码块高亮、信息图渲染、Echarts图表渲染、等功能。
+一个仿豆包的在线聊天工具，实现了写作模式、文生图、多模态、词槽输入框、流式Markdown渲染、Sources 来源引用、代码块高亮、信息图渲染、Echarts图表渲染等功能。
 👉 **[立即打开](https://fucll.github.io/chat-web/)**
 
 ### 💬 Agent Flow 智能体工作流编排
